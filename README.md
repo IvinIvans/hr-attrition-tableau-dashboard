@@ -9,12 +9,11 @@ departments, job roles, age groups and working conditions.
 Who is leaving the company, and what factors are linked to attrition?
 
 ## Data
-Sample HR dataset (1,470 employees, 39 columns). Source: [name it here].
-This is a sample dataset, not real company data.
+The [sample HR workbook](HR%20Data.xlsx) has 1,470 employee records and 39 columns. It is included for practice and does not represent actual company records. The original publisher is not documented in this repository.
 
 ## Key insights
 - Overall attrition is 16.1% (237 of 1,470 employees).
-- Employees who work overtime leave at 30.5% vs 10.4% for those who don't.
+- Attrition is 30.5% in the overtime group and 10.4% in the non-overtime group. This is an association in the sample, not evidence that overtime causes attrition.
 - Sales Representatives have the highest attrition (39.8%).
 - Employees under 25 have the highest attrition by age band (39.2%).
 
@@ -24,7 +23,7 @@ This is a sample dataset, not real company data.
 - Adjustable age bin size
 
 ## How to open
-Download `HR_Dashboard.twbx` and open it in Tableau Desktop.
+Download the [packaged Tableau workbook](HR_Dashboard.twbx) and open it in Tableau Desktop. Use the department, gender and marital status filters to explore the sample.
 
 ## Tools
 Tableau, Excel
